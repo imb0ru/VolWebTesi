@@ -1,0 +1,9 @@
+*.pem
+db.sqlite3
+*.DS_Store
+docker/.env
+venv/*
+minio_storage
+*__pycache__
+media/*
+/media/symbols/*
